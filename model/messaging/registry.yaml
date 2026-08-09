@@ -430,3 +430,18 @@ groups:
         brief: >
           The UTC epoch seconds at which the message has been accepted and stored in the entity.
         examples: 1701393730
+  - id: registry.messaging.ibmmq
+    type: attribute_group
+    display_name: IBM MQ Attributes
+    brief: >
+      This group describes attributes specific to IBM MQ.
+    attributes:
+      - id: messaging.ibmmq.queue_manager.id
+        type: string
+        stability: development
+        brief: >
+          The 48-byte intrinsic Queue Manager Identifier (QMID).
+        note: >
+          Required because Queue Manager names are not globally unique in federated architectures.
+        examples: ['QM1.00000000000000000000000000000000']
+        requirement_level: opt_in
